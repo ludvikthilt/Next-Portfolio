@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "slug": "ecommerce-react",
+    "title": "Boutique en ligne React",
+    "description": "Application e-commerce complète avec panier, paiement Stripe et gestion des stocks. Interface moderne et responsive avec React et Redux.",
+    "link": "https://github.com/username/ecommerce-react",
+    "date": "2024-03-15",
+    "role": "Développeur Full-Stack"
+  },
+  {
+    "id": 2,
+    "slug": "api-rest-nodejs",
+    "title": "API REST Node.js",
+    "description": "API robuste pour gestion d'utilisateurs avec authentification JWT, validation des données et documentation Swagger.",
+    "link": "https://github.com/username/api-rest-nodejs",
+    "date": "2024-01-20",
+    "role": "Développeur Backend"
+  },
+  {
+    "id": 3,
+    "slug": "dashboard-analytics",
+    "title": "Dashboard Analytics",
+    "description": "Interface d'administration avec graphiques interactifs, tableaux de données et exports PDF. Développé avec Vue.js et Chart.js.",
+    "link": "https://dashboard-analytics.vercel.app",
+    "date": "2023-11-08",
+    "role": "Développeur Frontend"
+  },
+  {
+    "id": 4,
+    "slug": "app-mobile-flutter",
+    "title": "Application Mobile de Fitness",
+    "description": "App mobile cross-platform pour suivi d'entraînements avec géolocalisation, notifications push et synchronisation cloud.",
+    "link": "https://play.google.com/store/apps/fitness-tracker",
+    "date": "2023-09-12",
+    "role": "Développeur Mobile"
+  },
+  {
+    "id": 5,
+    "slug": "chatbot-ia",
+    "title": "Chatbot IA Customer Support",
+    "description": "Assistant virtuel intelligent utilisant OpenAI GPT pour répondre aux questions clients avec base de connaissances intégrée.",
+    "link": "https://github.com/username/chatbot-ia",
+    "date": "2024-02-28",
+    "role": "Développeur IA"
+  },
+  {
+    "id": 6,
+    "slug": "portfolio-3d",
+    "title": "Portfolio 3D Interactif",
+    "description": "Site portfolio personnel avec animations Three.js, effets de parallaxe et design immersif. Optimisé pour tous les appareils.",
+    "link": "https://portfolio3d.netlify.app",
+    "date": "2023-12-05",
+    "role": "Développeur Creative"
+  },
+  {
+    "id": 7,
+    "slug": "systeme-reservation",
+    "title": "Système de Réservation Hôtelier",
+    "description": "Plateforme complète de réservation avec calendrier, paiements, notifications email et panel d'administration.",
+    "link": "https://hotel-booking-system.com",
+    "date": "2023-08-17",
+    "role": "Lead Developer"
+  },
+  {
+    "id": 8,
+    "slug": "blockchain-nft",
+    "title": "Marketplace NFT",
+    "description": "Plateforme décentralisée pour créer, acheter et vendre des NFTs avec smart contracts Ethereum et interface Web3.",
+    "link": "https://github.com/username/nft-marketplace",
+    "date": "2023-10-22",
+    "role": "Développeur Blockchain"
+  },
+  {
+    "id": 9,
+    "slug": "cms-headless",
+    "title": "CMS Headless Custom",
+    "description": "Système de gestion de contenu découplé avec API GraphQL, interface d'édition intuitive et multi-site support.",
+    "link": "https://github.com/username/headless-cms",
+    "date": "2024-01-10",
+    "role": "Architecte Solution"
+  },
+  {
+    "id": 10,
+    "slug": "jeu-2d-unity",
+    "title": "Jeu 2D Platformer",
+    "description": "Jeu de plateforme rétro avec 20 niveaux, système de score, power-ups et bande sonore originale. Développé avec Unity.",
+    "link": "https://itch.io/retro-platformer-game",
+    "date": "2023-07-30",
+    "role": "Game Developer"
+  },
+  {
+    "id": 11,
+    "slug": "monitoring-devops",
+    "title": "Stack Monitoring DevOps",
+    "description": "Solution complète de monitoring avec Prometheus, Grafana et alerting automatique. Containerisé avec Docker.",
+    "link": "https://github.com/username/monitoring-stack",
+    "date": "2023-12-18",
+    "role": "DevOps Engineer"
+  },
+  {
+    "id": 12,
+    "slug": "extension-browser",
+    "title": "Extension Navigateur Productivité",
+    "description": "Extension Chrome/Firefox pour bloquer les distractions, tracker le temps et améliorer la productivité avec statistiques détaillées.",
+    "link": "https://chrome.google.com/webstore/productivity-extension",
+    "date": "2024-02-05",
+    "role": "Développeur Extension"
+  },
+  {
+    "id": 13,
+    "slug": "projet-12",
+    "title": "jespère que ",
+    "description": "lmonn",
+    "link": "zfeef!la,",
+    "date": "2025-09-07",
+    "role": "aneoda"
+  },
+  {
+    "id": 14,
+    "slug": "projet-13",
+    "title": "jespère que ",
+    "description": "ed",
+    "link": "zfeef!la,",
+    "date": "2025-09-07",
+    "role": "aneoda"
+  },
+  {
+    "id": 15,
+    "slug": "projet-14",
+    "title": "jespère que ",
+    "description": "l\"f",
+    "link": "zfeef!la,",
+    "date": "2025-09-07",
+    "role": "aneoda"
+  }
+]
